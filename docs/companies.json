@@ -24,6 +24,12 @@
             "TiMi Studio Group",
             "LightSpeed Studios",
             "honor of kings",
+            "monster hunter outlanders",
+            "モンスターハンター アウトランダーズ",
+            "モンハンアウトランダーズ",
+            "arena breakout",
+            "Call of Duty: Mobile",
+            "morefun studios",
             "hunyuan",
             "yuanbao",
             "腾讯元宝",
@@ -32,9 +38,21 @@
             "微信",
             "ウィーチャット",
             "joox",
+            "腾讯视频",
+            "wetv",
+            "qq music",
+            "QQ音乐",
+            "Webnovel",
             "腾讯",
             "騰訊",
-            "テンセント"
+            "テンセント",
+            "tdesign",
+            "ncnn",
+            "mmkv",
+            "sogou",
+            "搜狗",
+            "china literature",
+            "阅文集团"
         ],
         "note": ""
     },
@@ -64,10 +82,14 @@
             "oceanengine.com",
             "picoxr.com",
             "fanqienovel.com",
-            "fizzo.org"
+            "fizzo.org",
+            "lynxjs.org"
         ],
         "names": [
             "Nuverse",
+            "ui-tars",
+            "deerflow",
+            "Midscene.js",
             "doubao",
             "seedance",
             "seedream",
@@ -91,7 +113,16 @@
             "ティックトック",
             "Lark",
             "ByteDance",
-            "バイトダンス"
+            "バイトダンス",
+            "rspack",
+            "rsbuild",
+            "rspress",
+            "rsdoctor",
+            "rslib",
+            "rstest",
+            "Modern.js",
+            "arco design",
+            "cloudwego"
         ],
         "note": ""
     },
@@ -99,6 +130,7 @@
         "company": "Alibaba",
         "genres": [
             "ai",
+            "social",
             "shopping",
             "companies"
         ],
@@ -117,19 +149,43 @@
             "dingtalk.co.jp",
             "cainiao.com",
             "youku.com",
-            "ucweb.com"
+            "ucweb.com",
+            "goofish.com"
         ],
         "names": [
             "qwen",
             "tongyi",
             "通义千问",
             "通義千問",
+            "通义万相",
+            "youku",
+            "优酷",
             "aliexpress",
             "taobao",
             "tmall",
             "淘宝",
             "淘寶",
             "タオバオ",
+            "xianyu",
+            "goofish",
+            "闲鱼",
+            "Ele.me",
+            "饿了么",
+            "fliggy",
+            "飞猪",
+            "cainiao",
+            "菜鸟",
+            "apache dubbo",
+            "nacos",
+            "rocketmq",
+            "seata",
+            "ahooks",
+            "formily",
+            "element ui",
+            "elemefe",
+            "gaode",
+            "高德地图",
+            "Amap",
             "Alibaba",
             "阿里巴巴",
             "アリババグループ",
@@ -145,7 +201,8 @@
     {
         "company": "Ant Group",
         "genres": [
-            "shopping"
+            "shopping",
+            "companies"
         ],
         "domains": [
             "antgroup.com",
@@ -153,7 +210,11 @@
         ],
         "names": [
             "alipay",
-            "支付宝"
+            "支付宝",
+            "ant design",
+            "oceanbase",
+            "umijs",
+            "Egg.js"
         ],
         "note": ""
     },
@@ -161,6 +222,7 @@
         "company": "Baidu",
         "genres": [
             "ai",
+            "social",
             "companies"
         ],
         "domains": [
@@ -172,9 +234,17 @@
         "names": [
             "文心一言",
             "ERNIE",
+            "paddlepaddle",
+            "paddleocr",
+            "飞桨",
+            "simeji",
+            "facemoji",
             "Baidu",
             "百度",
-            "バイドゥ"
+            "バイドゥ",
+            "echarts",
+            "apollo go",
+            "萝卜快跑"
         ],
         "note": ""
     },
@@ -182,6 +252,7 @@
         "company": "NetEase",
         "genres": [
             "games",
+            "social",
             "companies"
         ],
         "domains": [
@@ -194,6 +265,9 @@
         "names": [
             "NetEase",
             "NetEase Games",
+            "Everstone Studio",
+            "eggy party",
+            "蛋仔派对",
             "naraka bladepoint",
             "sea of remnants",
             "ネットイース",
@@ -205,6 +279,7 @@
             "once human",
             "Identity V",
             "Ananta",
+            "网易云音乐",
             "网易",
             "網易"
         ],
@@ -240,6 +315,7 @@
         ],
         "names": [
             "kling ai",
+            "Kolors",
             "Kuaishou",
             "快手"
         ],
@@ -373,6 +449,83 @@
         "note": ""
     },
     {
+        "company": "Mango TV",
+        "genres": [
+            "social"
+        ],
+        "domains": [],
+        "names": [
+            "Mango TV",
+            "芒果TV"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Dianzhong",
+        "genres": [
+            "social"
+        ],
+        "domains": [],
+        "names": [
+            "dramabox",
+            "Dianzhong",
+            "点众科技"
+        ],
+        "note": ""
+    },
+    {
+        "company": "HUYA",
+        "genres": [
+            "social"
+        ],
+        "domains": [
+            "huya.com"
+        ],
+        "names": [
+            "HUYA",
+            "虎牙直播"
+        ],
+        "note": ""
+    },
+    {
+        "company": "DouYu",
+        "genres": [
+            "social"
+        ],
+        "domains": [],
+        "names": [
+            "DouYu",
+            "斗鱼"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Douban",
+        "genres": [
+            "social"
+        ],
+        "domains": [],
+        "names": [
+            "Douban",
+            "豆瓣"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Ximalaya",
+        "genres": [
+            "social"
+        ],
+        "domains": [
+            "ximalaya.com"
+        ],
+        "names": [
+            "Ximalaya",
+            "喜马拉雅"
+        ],
+        "note": ""
+    },
+    {
         "company": "DeepSeek",
         "genres": [
             "ai"
@@ -416,7 +569,8 @@
             "glm-4",
             "glm-5",
             "Zhipu",
-            "智谱"
+            "智谱",
+            "cogvideox"
         ],
         "note": ""
     },
@@ -575,6 +729,49 @@
         "note": ""
     },
     {
+        "company": "ModelBest",
+        "genres": [
+            "ai"
+        ],
+        "domains": [],
+        "names": [
+            "ModelBest",
+            "minicpm",
+            "openbmb",
+            "面壁智能"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Labring",
+        "genres": [
+            "ai"
+        ],
+        "domains": [],
+        "names": [
+            "fastgpt",
+            "环界云计算"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Kunlun Tech",
+        "genres": [
+            "ai",
+            "companies"
+        ],
+        "domains": [
+            "kunlun.com",
+            "skywork.ai"
+        ],
+        "names": [
+            "Skywork",
+            "Kunlun Tech",
+            "昆仑万维"
+        ],
+        "note": ""
+    },
+    {
         "company": "JD.com",
         "genres": [
             "shopping"
@@ -627,15 +824,6 @@
         "genres": [],
         "domains": [
             "shopcider.com"
-        ],
-        "names": [],
-        "note": ""
-    },
-    {
-        "company": "YesStyle",
-        "genres": [],
-        "domains": [
-            "yesstyle.com"
         ],
         "names": [],
         "note": ""
@@ -704,7 +892,61 @@
         ],
         "names": [
             "ctrip",
-            "携程"
+            "携程",
+            "qunar",
+            "去哪儿"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Tongcheng Travel",
+        "genres": [
+            "shopping"
+        ],
+        "domains": [],
+        "names": [
+            "Tongcheng Travel",
+            "同程旅行"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Dewu",
+        "genres": [
+            "shopping"
+        ],
+        "domains": [],
+        "names": [
+            "Dewu",
+            "poizon",
+            "得物"
+        ],
+        "note": ""
+    },
+    {
+        "company": "UnionPay",
+        "genres": [
+            "shopping"
+        ],
+        "domains": [],
+        "names": [
+            "UnionPay",
+            "银联",
+            "銀聯"
+        ],
+        "note": ""
+    },
+    {
+        "company": "DiDi",
+        "genres": [
+            "companies"
+        ],
+        "domains": [
+            "didiglobal.com"
+        ],
+        "names": [
+            "didi global",
+            "滴滴"
         ],
         "note": ""
     },
@@ -755,19 +997,24 @@
     },
     {
         "company": "Hello Group",
-        "genres": [],
+        "genres": [
+            "social"
+        ],
         "domains": [
             "immomo.com",
             "hellogroup.com"
         ],
-        "names": [],
+        "names": [
+            "探探"
+        ],
         "note": ""
     },
     {
         "company": "Cheetah Mobile",
         "genres": [],
         "domains": [
-            "cmcm.com"
+            "cmcm.com",
+            "cleanmasterofficial.com"
         ],
         "names": [],
         "note": ""
@@ -780,12 +1027,14 @@
         "domains": [
             "wps.com",
             "wps365.jp",
-            "kingsoft.jp"
+            "kingsoft.jp",
+            "kingsoft.com"
         ],
         "names": [
             "Kingsoft",
             "キングソフト",
-            "wps office"
+            "wps office",
+            "金山云"
         ],
         "note": ""
     },
@@ -797,7 +1046,10 @@
         "domains": [
             "wondershare.com",
             "wondershare.jp",
-            "wondershare.co.jp"
+            "wondershare.co.jp",
+            "edrawsoft.com",
+            "tomoviee.ai",
+            "media.io"
         ],
         "names": [
             "Wondershare",
@@ -805,7 +1057,95 @@
             "フィモーラ",
             "pdfelement",
             "recoverit",
-            "uniconverter"
+            "uniconverter",
+            "Dr.Fone",
+            "democreator",
+            "virbo",
+            "mobiletrans",
+            "edrawmax",
+            "edrawmind",
+            "Edraw.AI"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Qihoo 360",
+        "genres": [
+            "companies"
+        ],
+        "domains": [
+            "360.cn",
+            "360totalsecurity.com"
+        ],
+        "names": [
+            "qihoo",
+            "奇虎"
+        ],
+        "note": ""
+    },
+    {
+        "company": "PingCAP",
+        "genres": [
+            "companies"
+        ],
+        "domains": [
+            "pingcap.com"
+        ],
+        "names": [
+            "PingCAP",
+            "TiDB",
+            "TiKV"
+        ],
+        "note": ""
+    },
+    {
+        "company": "QingCloud",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "QingCloud",
+            "kubesphere",
+            "青云"
+        ],
+        "note": ""
+    },
+    {
+        "company": "UnionTech",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "uniontech software",
+            "deepin",
+            "统信"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Kylin Software",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "openkylin",
+            "麒麟软件"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Youzan",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Youzan",
+            "有赞",
+            "Vant"
         ],
         "note": ""
     },
@@ -862,7 +1202,8 @@
         ],
         "domains": [
             "apowersoft.com",
-            "apowersoft.jp"
+            "apowersoft.jp",
+            "letsview.com"
         ],
         "names": [
             "Apowersoft",
@@ -893,7 +1234,9 @@
         "domains": [
             "digiarty.com",
             "videoproc.com",
-            "aiarty.com"
+            "aiarty.com",
+            "macxdvd.com",
+            "winxdvd.com"
         ],
         "names": [
             "Digiarty",
@@ -910,14 +1253,16 @@
         "domains": [
             "tenorshare.com",
             "tenorshare.net",
-            "tenorshare.jp"
+            "tenorshare.jp",
+            "tenorshare.tw"
         ],
         "names": [
             "Tenorshare",
             "4ddig",
             "reiboot",
             "4ukey",
-            "ultdata"
+            "ultdata",
+            "icarefone"
         ],
         "note": ""
     },
@@ -955,7 +1300,8 @@
             "companies"
         ],
         "domains": [
-            "leawo.org"
+            "leawo.org",
+            "leawo.com"
         ],
         "names": [
             "Leawo",
@@ -970,11 +1316,71 @@
         ],
         "domains": [
             "zwsoft.com",
-            "zwsoft.co.jp"
+            "zwsoft.co.jp",
+            "zwcad.com"
         ],
         "names": [
             "ZWSOFT",
             "zwcad"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Everimaging",
+        "genres": [
+            "companies"
+        ],
+        "domains": [
+            "fotor.com",
+            "everimaging.com",
+            "pxbee.com",
+            "facewow.ai"
+        ],
+        "names": [
+            "Everimaging",
+            "fotor"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Coolmuster",
+        "genres": [
+            "companies"
+        ],
+        "domains": [
+            "coolmuster.com"
+        ],
+        "names": [
+            "Coolmuster"
+        ],
+        "note": ""
+    },
+    {
+        "company": "iMobie",
+        "genres": [
+            "companies"
+        ],
+        "domains": [
+            "imobie.com"
+        ],
+        "names": [
+            "iMobie",
+            "anytrans",
+            "phonerescue",
+            "droidkit"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Gihosoft",
+        "genres": [
+            "companies"
+        ],
+        "domains": [
+            "gihosoft.com"
+        ],
+        "names": [
+            "Gihosoft"
         ],
         "note": ""
     },
@@ -1000,14 +1406,22 @@
     {
         "company": "Huawei",
         "genres": [
-            "electronics"
+            "electronics",
+            "ai",
+            "companies"
         ],
         "domains": [
             "huawei.com"
         ],
         "names": [
             "Huawei",
-            "ファーウェイ"
+            "ファーウェイ",
+            "harmonyos",
+            "openharmony",
+            "mindspore",
+            "openeuler",
+            "kubeedge",
+            "opengemini"
         ],
         "note": ""
     },
@@ -1194,6 +1608,96 @@
         ],
         "names": [
             "Unihertz"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Oukitel",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "oukitel.com"
+        ],
+        "names": [
+            "Oukitel"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Cubot",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "cubot.net"
+        ],
+        "names": [
+            "Cubot"
+        ],
+        "note": ""
+    },
+    {
+        "company": "BOE",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "boe technology",
+            "京东方"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Tianma",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "tianma microelectronics",
+            "天马微电子"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Goodix",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Goodix",
+            "汇顶"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Quectel",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "quectel.com"
+        ],
+        "names": [
+            "Quectel",
+            "移远"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Fibocom",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "fibocom.com"
+        ],
+        "names": [
+            "Fibocom",
+            "广和通"
         ],
         "note": ""
     },
@@ -1394,7 +1898,21 @@
         ],
         "names": [
             "Lenovo",
-            "レノボ"
+            "レノボ",
+            "thinkpad"
+        ],
+        "note": ""
+    },
+    {
+        "company": "ACEMAGIC",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "ACEMAGIC",
+            "nipogi",
+            "cyx industrial"
         ],
         "note": ""
     },
@@ -1510,6 +2028,28 @@
         "note": ""
     },
     {
+        "company": "Miyoo",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "Miyoo"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Powkiddy",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "Powkiddy"
+        ],
+        "note": ""
+    },
+    {
         "company": "KTC",
         "genres": [
             "pc"
@@ -1584,6 +2124,17 @@
         ],
         "names": [
             "Huion"
+        ],
+        "note": ""
+    },
+    {
+        "company": "VEIKK",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "VEIKK"
         ],
         "note": ""
     },
@@ -1930,6 +2481,65 @@
         "note": ""
     },
     {
+        "company": "Longsys",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "Longsys",
+            "江波龙"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Netac",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "Netac",
+            "朗科"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Fanxiang",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "Fanxiang"
+        ],
+        "note": ""
+    },
+    {
+        "company": "KingBank",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "KingBank",
+            "金百达"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Powev",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "gloway",
+            "光威"
+        ],
+        "note": ""
+    },
+    {
         "company": "ORICO",
         "genres": [
             "pc"
@@ -2039,6 +2649,311 @@
         "note": ""
     },
     {
+        "company": "H3C",
+        "genres": [
+            "pc"
+        ],
+        "domains": [
+            "h3c.com"
+        ],
+        "names": [
+            "H3C",
+            "新华三"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Inspur",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "Inspur",
+            "浪潮"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Sugon",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "Sugon",
+            "中科曙光"
+        ],
+        "note": ""
+    },
+    {
+        "company": "YMTC",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "YMTC",
+            "yangtze memory",
+            "长江存储"
+        ],
+        "note": ""
+    },
+    {
+        "company": "CXMT",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "CXMT",
+            "changxin memory",
+            "长鑫存储"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Loongson",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "Loongson",
+            "龙芯"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Zhaoxin",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "Zhaoxin",
+            "兆芯"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Hygon",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "Hygon",
+            "海光信息"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Moore Threads",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "Moore Threads",
+            "摩尔线程"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Cambricon",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "Cambricon",
+            "寒武纪"
+        ],
+        "note": ""
+    },
+    {
+        "company": "CIX Technology",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "cix p1",
+            "此芯"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Rockchip",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "Rockchip",
+            "瑞芯微"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Allwinner",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "Allwinner",
+            "全志科技"
+        ],
+        "note": ""
+    },
+    {
+        "company": "SMIC",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "SMIC",
+            "中芯国际"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Hua Hong",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "hua hong semiconductor",
+            "华虹半导体"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Espressif",
+        "genres": [
+            "pc"
+        ],
+        "domains": [
+            "espressif.com"
+        ],
+        "names": [
+            "Espressif",
+            "esp32",
+            "esp8266",
+            "乐鑫"
+        ],
+        "note": ""
+    },
+    {
+        "company": "GigaDevice",
+        "genres": [
+            "pc"
+        ],
+        "domains": [
+            "gigadevice.com"
+        ],
+        "names": [
+            "GigaDevice",
+            "gd32",
+            "兆易创新"
+        ],
+        "note": ""
+    },
+    {
+        "company": "WCH",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "ch340",
+            "ch343",
+            "qinheng"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Shenzhen Xunlong",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "orange pi",
+            "Shenzhen Xunlong"
+        ],
+        "note": ""
+    },
+    {
+        "company": "JLC",
+        "genres": [
+            "pc"
+        ],
+        "domains": [
+            "jlcpcb.com",
+            "lcsc.com"
+        ],
+        "names": [
+            "jlcpcb",
+            "lcsc",
+            "easyeda"
+        ],
+        "note": ""
+    },
+    {
+        "company": "PCBWay",
+        "genres": [
+            "pc"
+        ],
+        "domains": [
+            "pcbway.com"
+        ],
+        "names": [
+            "PCBWay"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Seeed Studio",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "Seeed Studio",
+            "seeed"
+        ],
+        "note": ""
+    },
+    {
+        "company": "M5Stack",
+        "genres": [
+            "pc"
+        ],
+        "domains": [],
+        "names": [
+            "M5Stack"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Waveshare",
+        "genres": [
+            "pc"
+        ],
+        "domains": [
+            "waveshare.com"
+        ],
+        "names": [
+            "Waveshare"
+        ],
+        "note": ""
+    },
+    {
         "company": "Anker",
         "genres": [
             "electronics"
@@ -2110,7 +3025,69 @@
             "ravpower.jp"
         ],
         "names": [
-            "RAVPower"
+            "RAVPower",
+            "taotronics",
+            "hootoo",
+            "sunvalley group",
+            "VAVA"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Joyroom",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Joyroom",
+            "机乐堂"
+        ],
+        "note": ""
+    },
+    {
+        "company": "LDNIO",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "LDNIO"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Essager",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Essager"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Nillkin",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "nillkin.com"
+        ],
+        "names": [
+            "Nillkin"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Benks",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Benks"
         ],
         "note": ""
     },
@@ -2554,6 +3531,89 @@
         "note": ""
     },
     {
+        "company": "iBasso Audio",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "ibasso"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Zidoo",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "eversolo.com",
+            "luxsinaudio.com"
+        ],
+        "names": [
+            "Zidoo",
+            "eversolo",
+            "luxsin"
+        ],
+        "note": ""
+    },
+    {
+        "company": "KZ Acoustics",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "KZ Acoustics",
+            "knowledge zenith"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Hidizs",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Hidizs"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Aune",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "aune audio"
+        ],
+        "note": ""
+    },
+    {
+        "company": "TINHIFI",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "TINHIFI"
+        ],
+        "note": ""
+    },
+    {
+        "company": "TANGZU",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "TANGZU"
+        ],
+        "note": ""
+    },
+    {
         "company": "Shokz",
         "genres": [
             "electronics"
@@ -2594,6 +3654,18 @@
         "names": [
             "Mibro",
             "ミブロ"
+        ],
+        "note": ""
+    },
+    {
+        "company": "KOSPET",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "KOSPET",
+            "amazwear"
         ],
         "note": ""
     },
@@ -3165,6 +4237,150 @@
         "note": ""
     },
     {
+        "company": "Yongnuo",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Yongnuo",
+            "永诺"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Accsoon",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Accsoon"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Hubsan",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Hubsan"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Potensic",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Potensic"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Zero Zero Robotics",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "hoverair.com"
+        ],
+        "names": [
+            "hoverair",
+            "Zero Zero Robotics"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Unitree",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Unitree",
+            "宇树"
+        ],
+        "note": ""
+    },
+    {
+        "company": "AgiBot",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "AgiBot",
+            "智元机器人"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Megvii",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Megvii",
+            "Face++",
+            "旷视"
+        ],
+        "note": ""
+    },
+    {
+        "company": "CloudWalk",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "cloudwalk technology",
+            "云从科技"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Horizon Robotics",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Horizon Robotics",
+            "地平线机器人"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Pony.ai",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Pony.ai",
+            "小马智行"
+        ],
+        "note": ""
+    },
+    {
+        "company": "WeRide",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "WeRide",
+            "文远知行"
+        ],
+        "note": ""
+    },
+    {
         "company": "Segway-Ninebot",
         "genres": [
             "electronics"
@@ -3265,6 +4481,187 @@
         "note": ""
     },
     {
+        "company": "Geely",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "geely.com"
+        ],
+        "names": [
+            "Geely",
+            "吉利汽车",
+            "Lynk & Co"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Chery",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "cheryinternational.com"
+        ],
+        "names": [
+            "omoda",
+            "jaecoo",
+            "exeed",
+            "jetour",
+            "奇瑞",
+            "オモダ",
+            "ジェイクー",
+            "Chery"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Great Wall Motor",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "gwm-global.com"
+        ],
+        "names": [
+            "GWM",
+            "Great Wall Motor",
+            "haval",
+            "长城汽车"
+        ],
+        "note": ""
+    },
+    {
+        "company": "SAIC Motor",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "saicmotor.com"
+        ],
+        "names": [
+            "SAIC Motor",
+            "上汽"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Changan",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "globalchangan.com",
+            "changan.com.cn"
+        ],
+        "names": [
+            "Changan",
+            "deepal",
+            "avatr",
+            "长安汽车"
+        ],
+        "note": ""
+    },
+    {
+        "company": "GAC",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "gacgroup.com",
+            "gac.com.cn"
+        ],
+        "names": [
+            "GAC",
+            "hyptec",
+            "广汽",
+            "広州汽車"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Leapmotor",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "leapmotor.net"
+        ],
+        "names": [
+            "Leapmotor",
+            "零跑"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Dongfeng",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "dongfeng-global.com"
+        ],
+        "names": [
+            "Dongfeng",
+            "东风汽车",
+            "東風汽車",
+            "ドンフェン"
+        ],
+        "note": ""
+    },
+    {
+        "company": "FAW",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "FAW",
+            "hongqi",
+            "一汽",
+            "红旗汽车"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Seres",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "AITO",
+            "seres group",
+            "赛力斯"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Wuling",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Wuling",
+            "五菱"
+        ],
+        "note": ""
+    },
+    {
+        "company": "ENGWE",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "engwe.com"
+        ],
+        "names": [
+            "ENGWE"
+        ],
+        "note": ""
+    },
+    {
         "company": "Yadea",
         "genres": [
             "electronics"
@@ -3357,7 +4754,62 @@
             "tcl.com"
         ],
         "names": [
-            "TCL"
+            "TCL",
+            "CSOT",
+            "华星光电"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Galanz",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "galanz.com"
+        ],
+        "names": [
+            "Galanz",
+            "格兰仕"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Joyoung",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Joyoung",
+            "九阳"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Deerma",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "deerma.com"
+        ],
+        "names": [
+            "Deerma",
+            "德尔玛"
+        ],
+        "note": ""
+    },
+    {
+        "company": "yeedi",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "yeedi.com"
+        ],
+        "names": [
+            "yeedi"
         ],
         "note": ""
     },
@@ -3857,6 +5309,136 @@
         "note": ""
     },
     {
+        "company": "AtomStack",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "atomstack.com"
+        ],
+        "names": [
+            "AtomStack"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Sculpfun",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Sculpfun"
+        ],
+        "note": ""
+    },
+    {
+        "company": "TwoTrees",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "TwoTrees"
+        ],
+        "note": ""
+    },
+    {
+        "company": "CATL",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "catl.com"
+        ],
+        "names": [
+            "CATL",
+            "宁德时代"
+        ],
+        "note": ""
+    },
+    {
+        "company": "LONGi",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "longi.com"
+        ],
+        "names": [
+            "LONGi",
+            "隆基"
+        ],
+        "note": ""
+    },
+    {
+        "company": "JinkoSolar",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "jinkosolar.com"
+        ],
+        "names": [
+            "JinkoSolar",
+            "jinko solar",
+            "晶科能源"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Trina Solar",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "trinasolar.com"
+        ],
+        "names": [
+            "Trina Solar",
+            "trinasolar",
+            "天合光能"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Growatt",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [
+            "growatt.com"
+        ],
+        "names": [
+            "Growatt"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Gotion",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "Gotion",
+            "国轩高科"
+        ],
+        "note": ""
+    },
+    {
+        "company": "EVE Energy",
+        "genres": [
+            "electronics"
+        ],
+        "domains": [],
+        "names": [
+            "EVE Energy",
+            "亿纬锂能"
+        ],
+        "note": ""
+    },
+    {
         "company": "HoYoverse",
         "genres": [
             "games"
@@ -4068,7 +5650,44 @@
         "names": [
             "ash echoes",
             "アッシュエコーズ",
-            "古剑奇谭"
+            "古剑奇谭",
+            "swords of legends"
+        ],
+        "note": ""
+    },
+    {
+        "company": "AISNO Games",
+        "genres": [
+            "games"
+        ],
+        "domains": [],
+        "names": [
+            "AISNO Games",
+            "无期迷途"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Ultizero Games",
+        "genres": [
+            "games"
+        ],
+        "domains": [],
+        "names": [
+            "Ultizero Games",
+            "lost soul aside"
+        ],
+        "note": ""
+    },
+    {
+        "company": "SPARK NEXA",
+        "genres": [
+            "games"
+        ],
+        "domains": [],
+        "names": [
+            "SPARK NEXA",
+            "プロジェクト夢遊"
         ],
         "note": ""
     },
@@ -4356,6 +5975,591 @@
         "domains": [],
         "names": [
             "Gamirror Games"
+        ],
+        "note": ""
+    },
+    {
+        "company": "MINISO",
+        "genres": [
+            "shopping"
+        ],
+        "domains": [
+            "miniso.com"
+        ],
+        "names": [
+            "MINISO",
+            "名创优品",
+            "名創優品",
+            "メイソウ"
+        ],
+        "note": "Apologized in 2022 for marketing itself as a Japanese brand"
+    },
+    {
+        "company": "Chi Forest",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Chi Forest",
+            "genki forest",
+            "元气森林",
+            "元気森林"
+        ],
+        "note": "Formerly Genki Forest, with a Japanese-style name and label"
+    },
+    {
+        "company": "Nayuki",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "naixue",
+            "奈雪的茶",
+            "奈雪の茶"
+        ],
+        "note": "Dropped the Japanese の from its Chinese name in 2022"
+    },
+    {
+        "company": "Marubi",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Marubi"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Florasis",
+        "genres": [
+            "companies"
+        ],
+        "domains": [
+            "florasis.com"
+        ],
+        "names": [
+            "Florasis",
+            "花西子",
+            "フローラシス"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Judydoll",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Judydoll",
+            "橘朵"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Flower Knows",
+        "genres": [
+            "companies"
+        ],
+        "domains": [
+            "flowerknows.co"
+        ],
+        "names": [
+            "Flower Knows",
+            "flowerknows",
+            "花知晓"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Yatsen",
+        "genres": [
+            "companies"
+        ],
+        "domains": [
+            "yatsenglobal.com"
+        ],
+        "names": [
+            "yatsen holding",
+            "perfect diary",
+            "完美日记",
+            "パーフェクトダイアリー"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Focallure",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Focallure",
+            "pinkflash"
+        ],
+        "note": ""
+    },
+    {
+        "company": "O.TWO.O",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "O.TWO.O"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Girlcult",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Girlcult"
+        ],
+        "note": ""
+    },
+    {
+        "company": "INTO YOU",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "intoyou"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Urban Revivo",
+        "genres": [
+            "companies"
+        ],
+        "domains": [
+            "urbanrevivo.com"
+        ],
+        "names": [
+            "Urban Revivo"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Pop Mart",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Pop Mart",
+            "泡泡玛特",
+            "ポップマート",
+            "labubu",
+            "ラブブ"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Mixue",
+        "genres": [
+            "companies"
+        ],
+        "domains": [
+            "mxbc.com"
+        ],
+        "names": [
+            "Mixue",
+            "蜜雪冰城"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Luckin Coffee",
+        "genres": [
+            "companies"
+        ],
+        "domains": [
+            "lkcoffee.com"
+        ],
+        "names": [
+            "luckin",
+            "瑞幸咖啡"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Chagee",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Chagee",
+            "霸王茶姬"
+        ],
+        "note": ""
+    },
+    {
+        "company": "HeyTea",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "HeyTea",
+            "喜茶"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Haidilao",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Haidilao",
+            "海底捞",
+            "海底撈"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Wahaha",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Wahaha",
+            "娃哈哈"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Nongfu Spring",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Nongfu Spring",
+            "农夫山泉"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Tsingtao Brewery",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Tsingtao",
+            "青岛啤酒"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Yili",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "yili group",
+            "伊利集团"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Li-Ning",
+        "genres": [
+            "companies"
+        ],
+        "domains": [
+            "lining.com"
+        ],
+        "names": [
+            "Li-Ning",
+            "李宁"
+        ],
+        "note": ""
+    },
+    {
+        "company": "ANTA Sports",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "ANTA Sports",
+            "安踏"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Bosideng",
+        "genres": [
+            "companies"
+        ],
+        "domains": [
+            "bosideng.com"
+        ],
+        "names": [
+            "Bosideng",
+            "波司登"
+        ],
+        "note": ""
+    },
+    {
+        "company": "China Mobile",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "China Mobile",
+            "中国移动",
+            "cmlink"
+        ],
+        "note": ""
+    },
+    {
+        "company": "China Unicom",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "China Unicom",
+            "中国联通"
+        ],
+        "note": ""
+    },
+    {
+        "company": "China Telecom",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "China Telecom",
+            "中国电信"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Air China",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Air China",
+            "中国国际航空"
+        ],
+        "note": ""
+    },
+    {
+        "company": "China Eastern Airlines",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "China Eastern Airlines",
+            "中国东方航空"
+        ],
+        "note": ""
+    },
+    {
+        "company": "China Southern Airlines",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "China Southern Airlines",
+            "中国南方航空"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Hainan Airlines",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Hainan Airlines",
+            "海南航空"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Spring Airlines",
+        "genres": [
+            "companies"
+        ],
+        "domains": [
+            "ch.com"
+        ],
+        "names": [
+            "Spring Airlines",
+            "春秋航空"
+        ],
+        "note": ""
+    },
+    {
+        "company": "H World Group",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "H World Group",
+            "huazhu",
+            "华住",
+            "汉庭"
+        ],
+        "note": ""
+    },
+    {
+        "company": "SF Express",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "SF Express",
+            "顺丰"
+        ],
+        "note": ""
+    },
+    {
+        "company": "COSCO Shipping",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "COSCO",
+            "中远海运"
+        ],
+        "note": ""
+    },
+    {
+        "company": "ICBC",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "ICBC",
+            "中国工商银行"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Bank of China",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Bank of China",
+            "中国银行"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Haoliners",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Haoliners",
+            "绘梦"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Light Chaser Animation",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Light Chaser Animation",
+            "追光动画"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Chengdu Coco Cartoon",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "coco cartoon",
+            "ne zha 2",
+            "哪吒之魔童闹海"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Enlight Media",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Enlight Media",
+            "光线传媒"
+        ],
+        "note": ""
+    },
+    {
+        "company": "Mindray",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "Mindray",
+            "迈瑞"
+        ],
+        "note": ""
+    },
+    {
+        "company": "BGI",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "bgi group",
+            "bgi genomics",
+            "华大基因"
+        ],
+        "note": ""
+    },
+    {
+        "company": "WuXi AppTec",
+        "genres": [
+            "companies"
+        ],
+        "domains": [],
+        "names": [
+            "WuXi AppTec",
+            "药明康德"
         ],
         "note": ""
     }
