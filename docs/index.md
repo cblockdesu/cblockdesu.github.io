@@ -4,12 +4,14 @@ cBlock is a browser extension that hides Chinese content on any website.
 
 ## Install
 
-| Chrome                                                                    | Firefox                                                            |
-| ------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| [![Available in the Chrome Web Store][cws-img]{width=198 height=60}][cws] | [![Get the add-on for Firefox][amo-img]{width=172 height=60}][amo] |
+| Chrome                                                                    | Edge                                                                 | Firefox                                                            |
+| ------------------------------------------------------------------------- | -------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| [![Available in the Chrome Web Store][cws-img]{width=198 height=60}][cws] | [![Get it from Microsoft Edge][edge-img]{width=226 height=60}][edge] | [![Get the add-on for Firefox][amo-img]{width=172 height=60}][amo] |
 
 [cws]: https://chromewebstore.google.com/detail/oondbgdckgnijklignemhffjlkioodgp
 [cws-img]: /images/chrome-web-store.png
+[edge]: https://microsoftedge.microsoft.com/addons/detail/cfjhbdjkjeapgmhgaljakgeppkhfhlaa
+[edge-img]: /images/microsoft-edge-add-ons.png
 [amo]: https://addons.mozilla.org/firefox/addon/cblock/
 [amo-img]: /images/firefox-add-ons.png
 

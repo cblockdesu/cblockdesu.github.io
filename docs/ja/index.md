@@ -4,12 +4,14 @@ cBlockはあらゆるWebサイトで中国語・中国系のコンテンツを�
 
 ## インストール
 
-| Chrome                                                            | Firefox                                                        |
-| ----------------------------------------------------------------- | -------------------------------------------------------------- |
-| [![Chrome ウェブストアで入手][cws-img]{width=198 height=60}][cws] | [![Firefox アドオンを入手][amo-img]{width=172 height=60}][amo] |
+| Chrome                                                            | Edge                                                              | Firefox                                                        |
+| ----------------------------------------------------------------- | ----------------------------------------------------------------- | -------------------------------------------------------------- |
+| [![Chrome ウェブストアで入手][cws-img]{width=198 height=60}][cws] | [![Microsoft Edge から入手][edge-img]{width=226 height=60}][edge] | [![Firefox アドオンを入手][amo-img]{width=172 height=60}][amo] |
 
 [cws]: https://chromewebstore.google.com/detail/oondbgdckgnijklignemhffjlkioodgp
 [cws-img]: /images/chrome-web-store.png
+[edge]: https://microsoftedge.microsoft.com/addons/detail/cfjhbdjkjeapgmhgaljakgeppkhfhlaa
+[edge-img]: /images/microsoft-edge-add-ons.png
 [amo]: https://addons.mozilla.org/firefox/addon/cblock/
 [amo-img]: /images/firefox-add-ons.png
 
